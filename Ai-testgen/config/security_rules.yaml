@@ -1,0 +1,88 @@
+# 脱敏规则配置文件
+# 定义需要脱敏的敏感信息类型和规则
+
+sanitization_rules:
+  # 个人身份信息
+  personal_info:
+    # 身份证号
+    id_card:
+      pattern: '\b[1-9]\d{5}(18|19|20)\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])\d{3}[\dXx]\b'
+      replacement: '[身份证号已脱敏]'
+      enabled: true
+
+    # 手机号
+    phone:
+      pattern: '\b1[3-9]\d{9}\b'
+      replacement: '[手机号已脱敏]'
+      enabled: true
+
+    # 邮箱
+    email:
+      pattern: '\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b'
+      replacement: '[邮箱已脱敏]'
+      enabled: true
+
+    # 银行卡号
+    bank_card:
+      pattern: '\b\d{16,19}\b'
+      replacement: '[银行卡号已脱敏]'
+      enabled: true
+
+  # 企业敏感信息
+  enterprise_info:
+    # 统一社会信用代码
+    credit_code:
+      pattern: '\b[0-9A-HJ-NPQRTUWXY]{2}\d{6}[0-9A-HJ-NPQRTUWXY]{10}\b'
+      replacement: '[统一社会信用代码已脱敏]'
+      enabled: true
+
+    # 企业内部系统IP
+    internal_ip:
+      pattern: '\b(10\.|172\.(1[6-9]|2[0-9]|3[0-1])\.|192\.168\.)\d{1,3}\.\d{1,3}\b'
+      replacement: '[内网IP已脱敏]'
+      enabled: true
+
+  # 技术敏感信息
+  technical_info:
+    # API密钥
+    api_key:
+      pattern: '(?i)(api[_-]?key|apikey|access[_-]?key)\s*[:=]\s*["\']?[A-Za-z0-9_\-]{20,}["\']?'
+      replacement: '[API密钥已脱敏]'
+      enabled: true
+
+    # Token
+    token:
+      pattern: '(?i)(token|bearer)\s*[:=]\s*["\']?[A-Za-z0-9_\-\.]{20,}["\']?'
+      replacement: '[Token已脱敏]'
+      enabled: true
+
+    # 数据库连接字符串
+    db_connection:
+      pattern: '(?i)(mongodb|mysql|postgresql|mssql)://[^:]+:[^@]+@[^/]+'
+      replacement: '[数据库连接已脱敏]'
+      enabled: true
+
+    # 密码
+    password:
+      pattern: '(?i)(password|passwd|pwd)\s*[:=]\s*["\']?[^\s"\']{6,}["\']?'
+      replacement: '[密码已脱敏]'
+      enabled: true
+
+  # 自定义规则
+  custom_rules:
+    # 可以添加自定义的脱敏规则
+    - name: "custom_field"
+      pattern: "自定义正则表达式"
+      replacement: "[自定义字段已脱敏]"
+      enabled: false
+
+# 全局配置
+global_config:
+  # 是否启用脱敏
+  enabled: true
+  # 是否记录脱敏日志
+  log_sanitization: true
+  # 脱敏日志级别
+  log_level: "WARNING"
+  # 是否在响应中标记脱敏字段
+  mark_sanitized: true

@@ -1,0 +1,598 @@
+{
+  "report_type": "monthly_cost",
+  "generated_at": "2026-02-04T19:04:13.257372",
+  "summary": {
+    "year": 2024,
+    "month": 1,
+    "total_cost": 6.1154,
+    "total_tokens": 144250,
+    "total_requests": 100,
+    "model_breakdown": {
+      "qwen-plus": {
+        "total_cost": 0.3179,
+        "total_tokens": 49045,
+        "total_requests": 34,
+        "average_cost_per_request": 0.00935,
+        "average_tokens_per_request": 1442.5,
+        "cost_percentage": 5.198351702259869
+      },
+      "qwen-turbo": {
+        "total_cost": 0.0555,
+        "total_tokens": 47355,
+        "total_requests": 33,
+        "average_cost_per_request": 0.001681818181818182,
+        "average_tokens_per_request": 1435.0,
+        "cost_percentage": 0.9075448866795304
+      },
+      "ernie-bot-4": {
+        "total_cost": 5.742,
+        "total_tokens": 47850,
+        "total_requests": 33,
+        "average_cost_per_request": 0.174,
+        "average_tokens_per_request": 1450.0,
+        "cost_percentage": 93.8941034110606
+      }
+    },
+    "daily_breakdown": {
+      "2024-01-01": {
+        "total_cost": 0.4124,
+        "total_tokens": 11165,
+        "total_requests": 14,
+        "average_cost_per_request": 0.02945714285714286
+      },
+      "2024-01-02": {
+        "total_cost": 1.0907,
+        "total_tokens": 25980,
+        "total_requests": 24,
+        "average_cost_per_request": 0.04544583333333333
+      },
+      "2024-01-03": {
+        "total_cost": 1.4588,
+        "total_tokens": 34620,
+        "total_requests": 24,
+        "average_cost_per_request": 0.060783333333333335
+      },
+      "2024-01-04": {
+        "total_cost": 1.8272,
+        "total_tokens": 43260,
+        "total_requests": 24,
+        "average_cost_per_request": 0.07613333333333333
+      },
+      "2024-01-05": {
+        "total_cost": 1.3263,
+        "total_tokens": 29225,
+        "total_requests": 14,
+        "average_cost_per_request": 0.09473571428571428
+      }
+    },
+    "hourly_breakdown": {
+      "2024-01-01 10:00": {
+        "total_cost": 0.0044,
+        "total_tokens": 700,
+        "total_requests": 1
+      },
+      "2024-01-01 11:00": {
+        "total_cost": 0.0008,
+        "total_tokens": 715,
+        "total_requests": 1
+      },
+      "2024-01-01 12:00": {
+        "total_cost": 0.0876,
+        "total_tokens": 730,
+        "total_requests": 1
+      },
+      "2024-01-01 13:00": {
+        "total_cost": 0.0047,
+        "total_tokens": 745,
+        "total_requests": 1
+      },
+      "2024-01-01 14:00": {
+        "total_cost": 0.0009,
+        "total_tokens": 760,
+        "total_requests": 1
+      },
+      "2024-01-01 15:00": {
+        "total_cost": 0.093,
+        "total_tokens": 775,
+        "total_requests": 1
+      },
+      "2024-01-01 16:00": {
+        "total_cost": 0.005,
+        "total_tokens": 790,
+        "total_requests": 1
+      },
+      "2024-01-01 17:00": {
+        "total_cost": 0.0009,
+        "total_tokens": 805,
+        "total_requests": 1
+      },
+      "2024-01-01 18:00": {
+        "total_cost": 0.0984,
+        "total_tokens": 820,
+        "total_requests": 1
+      },
+      "2024-01-01 19:00": {
+        "total_cost": 0.0053,
+        "total_tokens": 835,
+        "total_requests": 1
+      },
+      "2024-01-01 20:00": {
+        "total_cost": 0.001,
+        "total_tokens": 850,
+        "total_requests": 1
+      },
+      "2024-01-01 21:00": {
+        "total_cost": 0.1038,
+        "total_tokens": 865,
+        "total_requests": 1
+      },
+      "2024-01-01 22:00": {
+        "total_cost": 0.0056,
+        "total_tokens": 880,
+        "total_requests": 1
+      },
+      "2024-01-01 23:00": {
+        "total_cost": 0.001,
+        "total_tokens": 895,
+        "total_requests": 1
+      },
+      "2024-01-02 00:00": {
+        "total_cost": 0.1092,
+        "total_tokens": 910,
+        "total_requests": 1
+      },
+      "2024-01-02 01:00": {
+        "total_cost": 0.0059,
+        "total_tokens": 925,
+        "total_requests": 1
+      },
+      "2024-01-02 02:00": {
+        "total_cost": 0.0011,
+        "total_tokens": 940,
+        "total_requests": 1
+      },
+      "2024-01-02 03:00": {
+        "total_cost": 0.1146,
+        "total_tokens": 955,
+        "total_requests": 1
+      },
+      "2024-01-02 04:00": {
+        "total_cost": 0.0062,
+        "total_tokens": 970,
+        "total_requests": 1
+      },
+      "2024-01-02 05:00": {
+        "total_cost": 0.0011,
+        "total_tokens": 985,
+        "total_requests": 1
+      },
+      "2024-01-02 06:00": {
+        "total_cost": 0.12,
+        "total_tokens": 1000,
+        "total_requests": 1
+      },
+      "2024-01-02 07:00": {
+        "total_cost": 0.0065,
+        "total_tokens": 1015,
+        "total_requests": 1
+      },
+      "2024-01-02 08:00": {
+        "total_cost": 0.0012,
+        "total_tokens": 1030,
+        "total_requests": 1
+      },
+      "2024-01-02 09:00": {
+        "total_cost": 0.1254,
+        "total_tokens": 1045,
+        "total_requests": 1
+      },
+      "2024-01-02 10:00": {
+        "total_cost": 0.0068,
+        "total_tokens": 1060,
+        "total_requests": 1
+      },
+      "2024-01-02 11:00": {
+        "total_cost": 0.0013,
+        "total_tokens": 1075,
+        "total_requests": 1
+      },
+      "2024-01-02 12:00": {
+        "total_cost": 0.1308,
+        "total_tokens": 1090,
+        "total_requests": 1
+      },
+      "2024-01-02 13:00": {
+        "total_cost": 0.0071,
+        "total_tokens": 1105,
+        "total_requests": 1
+      },
+      "2024-01-02 14:00": {
+        "total_cost": 0.0013,
+        "total_tokens": 1120,
+        "total_requests": 1
+      },
+      "2024-01-02 15:00": {
+        "total_cost": 0.1362,
+        "total_tokens": 1135,
+        "total_requests": 1
+      },
+      "2024-01-02 16:00": {
+        "total_cost": 0.0074,
+        "total_tokens": 1150,
+        "total_requests": 1
+      },
+      "2024-01-02 17:00": {
+        "total_cost": 0.0014,
+        "total_tokens": 1165,
+        "total_requests": 1
+      },
+      "2024-01-02 18:00": {
+        "total_cost": 0.1416,
+        "total_tokens": 1180,
+        "total_requests": 1
+      },
+      "2024-01-02 19:00": {
+        "total_cost": 0.0077,
+        "total_tokens": 1195,
+        "total_requests": 1
+      },
+      "2024-01-02 20:00": {
+        "total_cost": 0.0014,
+        "total_tokens": 1210,
+        "total_requests": 1
+      },
+      "2024-01-02 21:00": {
+        "total_cost": 0.147,
+        "total_tokens": 1225,
+        "total_requests": 1
+      },
+      "2024-01-02 22:00": {
+        "total_cost": 0.008,
+        "total_tokens": 1240,
+        "total_requests": 1
+      },
+      "2024-01-02 23:00": {
+        "total_cost": 0.0015,
+        "total_tokens": 1255,
+        "total_requests": 1
+      },
+      "2024-01-03 00:00": {
+        "total_cost": 0.1524,
+        "total_tokens": 1270,
+        "total_requests": 1
+      },
+      "2024-01-03 01:00": {
+        "total_cost": 0.0083,
+        "total_tokens": 1285,
+        "total_requests": 1
+      },
+      "2024-01-03 02:00": {
+        "total_cost": 0.0015,
+        "total_tokens": 1300,
+        "total_requests": 1
+      },
+      "2024-01-03 03:00": {
+        "total_cost": 0.1578,
+        "total_tokens": 1315,
+        "total_requests": 1
+      },
+      "2024-01-03 04:00": {
+        "total_cost": 0.0086,
+        "total_tokens": 1330,
+        "total_requests": 1
+      },
+      "2024-01-03 05:00": {
+        "total_cost": 0.0016,
+        "total_tokens": 1345,
+        "total_requests": 1
+      },
+      "2024-01-03 06:00": {
+        "total_cost": 0.1632,
+        "total_tokens": 1360,
+        "total_requests": 1
+      },
+      "2024-01-03 07:00": {
+        "total_cost": 0.0089,
+        "total_tokens": 1375,
+        "total_requests": 1
+      },
+      "2024-01-03 08:00": {
+        "total_cost": 0.0016,
+        "total_tokens": 1390,
+        "total_requests": 1
+      },
+      "2024-01-03 09:00": {
+        "total_cost": 0.1686,
+        "total_tokens": 1405,
+        "total_requests": 1
+      },
+      "2024-01-03 10:00": {
+        "total_cost": 0.0092,
+        "total_tokens": 1420,
+        "total_requests": 1
+      },
+      "2024-01-03 11:00": {
+        "total_cost": 0.0017,
+        "total_tokens": 1435,
+        "total_requests": 1
+      },
+      "2024-01-03 12:00": {
+        "total_cost": 0.174,
+        "total_tokens": 1450,
+        "total_requests": 1
+      },
+      "2024-01-03 13:00": {
+        "total_cost": 0.0095,
+        "total_tokens": 1465,
+        "total_requests": 1
+      },
+      "2024-01-03 14:00": {
+        "total_cost": 0.0017,
+        "total_tokens": 1480,
+        "total_requests": 1
+      },
+      "2024-01-03 15:00": {
+        "total_cost": 0.1794,
+        "total_tokens": 1495,
+        "total_requests": 1
+      },
+      "2024-01-03 16:00": {
+        "total_cost": 0.0098,
+        "total_tokens": 1510,
+        "total_requests": 1
+      },
+      "2024-01-03 17:00": {
+        "total_cost": 0.0018,
+        "total_tokens": 1525,
+        "total_requests": 1
+      },
+      "2024-01-03 18:00": {
+        "total_cost": 0.1848,
+        "total_tokens": 1540,
+        "total_requests": 1
+      },
+      "2024-01-03 19:00": {
+        "total_cost": 0.0101,
+        "total_tokens": 1555,
+        "total_requests": 1
+      },
+      "2024-01-03 20:00": {
+        "total_cost": 0.0018,
+        "total_tokens": 1570,
+        "total_requests": 1
+      },
+      "2024-01-03 21:00": {
+        "total_cost": 0.1902,
+        "total_tokens": 1585,
+        "total_requests": 1
+      },
+      "2024-01-03 22:00": {
+        "total_cost": 0.0104,
+        "total_tokens": 1600,
+        "total_requests": 1
+      },
+      "2024-01-03 23:00": {
+        "total_cost": 0.0019,
+        "total_tokens": 1615,
+        "total_requests": 1
+      },
+      "2024-01-04 00:00": {
+        "total_cost": 0.1956,
+        "total_tokens": 1630,
+        "total_requests": 1
+      },
+      "2024-01-04 01:00": {
+        "total_cost": 0.0107,
+        "total_tokens": 1645,
+        "total_requests": 1
+      },
+      "2024-01-04 02:00": {
+        "total_cost": 0.002,
+        "total_tokens": 1660,
+        "total_requests": 1
+      },
+      "2024-01-04 03:00": {
+        "total_cost": 0.201,
+        "total_tokens": 1675,
+        "total_requests": 1
+      },
+      "2024-01-04 04:00": {
+        "total_cost": 0.011,
+        "total_tokens": 1690,
+        "total_requests": 1
+      },
+      "2024-01-04 05:00": {
+        "total_cost": 0.002,
+        "total_tokens": 1705,
+        "total_requests": 1
+      },
+      "2024-01-04 06:00": {
+        "total_cost": 0.2064,
+        "total_tokens": 1720,
+        "total_requests": 1
+      },
+      "2024-01-04 07:00": {
+        "total_cost": 0.0113,
+        "total_tokens": 1735,
+        "total_requests": 1
+      },
+      "2024-01-04 08:00": {
+        "total_cost": 0.0021,
+        "total_tokens": 1750,
+        "total_requests": 1
+      },
+      "2024-01-04 09:00": {
+        "total_cost": 0.2118,
+        "total_tokens": 1765,
+        "total_requests": 1
+      },
+      "2024-01-04 10:00": {
+        "total_cost": 0.0116,
+        "total_tokens": 1780,
+        "total_requests": 1
+      },
+      "2024-01-04 11:00": {
+        "total_cost": 0.0021,
+        "total_tokens": 1795,
+        "total_requests": 1
+      },
+      "2024-01-04 12:00": {
+        "total_cost": 0.2172,
+        "total_tokens": 1810,
+        "total_requests": 1
+      },
+      "2024-01-04 13:00": {
+        "total_cost": 0.0119,
+        "total_tokens": 1825,
+        "total_requests": 1
+      },
+      "2024-01-04 14:00": {
+        "total_cost": 0.0022,
+        "total_tokens": 1840,
+        "total_requests": 1
+      },
+      "2024-01-04 15:00": {
+        "total_cost": 0.2226,
+        "total_tokens": 1855,
+        "total_requests": 1
+      },
+      "2024-01-04 16:00": {
+        "total_cost": 0.0122,
+        "total_tokens": 1870,
+        "total_requests": 1
+      },
+      "2024-01-04 17:00": {
+        "total_cost": 0.0022,
+        "total_tokens": 1885,
+        "total_requests": 1
+      },
+      "2024-01-04 18:00": {
+        "total_cost": 0.228,
+        "total_tokens": 1900,
+        "total_requests": 1
+      },
+      "2024-01-04 19:00": {
+        "total_cost": 0.0125,
+        "total_tokens": 1915,
+        "total_requests": 1
+      },
+      "2024-01-04 20:00": {
+        "total_cost": 0.0023,
+        "total_tokens": 1930,
+        "total_requests": 1
+      },
+      "2024-01-04 21:00": {
+        "total_cost": 0.2334,
+        "total_tokens": 1945,
+        "total_requests": 1
+      },
+      "2024-01-04 22:00": {
+        "total_cost": 0.0128,
+        "total_tokens": 1960,
+        "total_requests": 1
+      },
+      "2024-01-04 23:00": {
+        "total_cost": 0.0023,
+        "total_tokens": 1975,
+        "total_requests": 1
+      },
+      "2024-01-05 00:00": {
+        "total_cost": 0.2388,
+        "total_tokens": 1990,
+        "total_requests": 1
+      },
+      "2024-01-05 01:00": {
+        "total_cost": 0.0131,
+        "total_tokens": 2005,
+        "total_requests": 1
+      },
+      "2024-01-05 02:00": {
+        "total_cost": 0.0024,
+        "total_tokens": 2020,
+        "total_requests": 1
+      },
+      "2024-01-05 03:00": {
+        "total_cost": 0.2442,
+        "total_tokens": 2035,
+        "total_requests": 1
+      },
+      "2024-01-05 04:00": {
+        "total_cost": 0.0134,
+        "total_tokens": 2050,
+        "total_requests": 1
+      },
+      "2024-01-05 05:00": {
+        "total_cost": 0.0024,
+        "total_tokens": 2065,
+        "total_requests": 1
+      },
+      "2024-01-05 06:00": {
+        "total_cost": 0.2496,
+        "total_tokens": 2080,
+        "total_requests": 1
+      },
+      "2024-01-05 07:00": {
+        "total_cost": 0.0137,
+        "total_tokens": 2095,
+        "total_requests": 1
+      },
+      "2024-01-05 08:00": {
+        "total_cost": 0.0025,
+        "total_tokens": 2110,
+        "total_requests": 1
+      },
+      "2024-01-05 09:00": {
+        "total_cost": 0.255,
+        "total_tokens": 2125,
+        "total_requests": 1
+      },
+      "2024-01-05 10:00": {
+        "total_cost": 0.014,
+        "total_tokens": 2140,
+        "total_requests": 1
+      },
+      "2024-01-05 11:00": {
+        "total_cost": 0.0025,
+        "total_tokens": 2155,
+        "total_requests": 1
+      },
+      "2024-01-05 12:00": {
+        "total_cost": 0.2604,
+        "total_tokens": 2170,
+        "total_requests": 1
+      },
+      "2024-01-05 13:00": {
+        "total_cost": 0.0143,
+        "total_tokens": 2185,
+        "total_requests": 1
+      }
+    },
+    "user_breakdown": {
+      "user-001": {
+        "total_cost": 0.3179,
+        "total_tokens": 49045,
+        "total_requests": 34,
+        "average_cost_per_request": 0.00935
+      },
+      "user-002": {
+        "total_cost": 0.0555,
+        "total_tokens": 47355,
+        "total_requests": 33,
+        "average_cost_per_request": 0.001681818181818182
+      },
+      "user-003": {
+        "total_cost": 5.742,
+        "total_tokens": 47850,
+        "total_requests": 33,
+        "average_cost_per_request": 0.174
+      }
+    }
+  },
+  "trend": {
+    "period_start": "2026-01-05T19:04:13.257372",
+    "period_end": "2026-02-04T19:04:13.257372",
+    "daily_costs": [],
+    "growth_rate": null,
+    "forecast": null
+  }
+}
